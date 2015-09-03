@@ -1,0 +1,7 @@
+- github API integration (read, write existing markdown files)
+- revision history
+- export pdf, html 
+- fixing the user interface/ux
+- moving the document title
+- fixing the sidebar
+- fixing the legacy code (following the meteor best practice)
