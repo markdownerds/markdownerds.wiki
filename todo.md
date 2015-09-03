@@ -5,3 +5,4 @@
 - moving the document title
 - fixing the sidebar
 - fixing the legacy code (following the meteor best practice)
+- security checking 
